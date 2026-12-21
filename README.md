@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/Memisics/DSA/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/Memisics/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1980-find-unique-binary-string](https://github.com/Memisics/DSA/tree/master/1980-find-unique-binary-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Memisics/DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -71,4 +72,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3719-longest-balanced-subarray-i](https://github.com/Memisics/DSA/tree/master/3719-longest-balanced-subarray-i) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Memisics/DSA/tree/master/0392-is-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Memisics/DSA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
